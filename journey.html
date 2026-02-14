@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Journey ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 30px;
+        }
+
+        .image-box img {
+            width: 320px;
+            max-width: 90%;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+            transition: 0.4s ease;
+        }
+
+        .image-box img:hover {
+            transform: scale(1.05);
+        }
+
+        p {
+            font-size: 19px;
+            max-width: 750px;
+            margin: 40px auto;
+            line-height: 1.8;
+        }
+
+        button {
+            padding: 12px 28px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            background: white;
+            color: #ff4e8b;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: pink;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>From Difficult Days to Beautiful Moments ❤️</h1>
+
+        <div class="image-box">
+            <!-- Change this image path -->
+            <img src="4.jpg" alt="Our Memory">
+        </div>
+
+        <p>
+            Although it was hard for us in the very beginning,
+            we had our misunderstandings and tough moments.
+            But slowly, we started understanding each other better.
+            We learned, we grew, and we stayed.
+            And now, we truly enjoy each other’s company.
+            Every moment with you feels warm, safe, and special.
+            I’m so grateful for us. 💕
+        </p>
+
+        <button onclick="nextPage()">Continue Our Story 💌</button>
+
+    </div>
+
+    <script>
+        function nextPage() {
+            window.location.href = "nextpage.html";
+        }
+    </script>
+
+</body>
+</html>

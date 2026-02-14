@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Special Video ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            padding: 60px 20px;
+        }
+
+        /* This prevents stretching completely */
+        video {
+            max-width: 90%;
+            max-height: 70vh;   /* Limits height */
+            width: auto;        /* IMPORTANT */
+            height: auto;       /* IMPORTANT */
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+
+        .message {
+            margin-top: 40px;
+            font-size: 22px;
+            line-height: 1.8;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        button {
+            margin-top: 40px;
+            padding: 8px 18px;
+            font-size: 14px;
+            border: none;
+            border-radius: 20px;
+            background: white;
+            color: #ff4e8b;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: pink;
+        }
+
+        @media (max-width: 600px) {
+            .message {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <video controls>
+            <source src="jiyalagena.mp4" type="video/mp4">
+        </video>
+
+        <div class="message">
+            <p>
+                This video holds some of my favourite memories with you pillu❤️🧿.
+                Every laugh, every smile, every moment we shared —
+                they mean the world to me.
+                Thank you for being my happiness,
+                my strength,
+                and my safe place.
+            </p>
+        </div>
+
+        <button onclick="goNext()">Next ❤️</button>
+
+    </div>
+
+    <script>
+        function goNext() {
+            window.location.href = "lastly.html";
+        }
+    </script>
+
+</body>
+</html>
